@@ -1,0 +1,6 @@
+{
+  "name": "সহজ হিসাব",
+  "description": "Bangladeshi small business Accounting & Inventory Management app (TallyKhata Pro). Tracks purchases, inventory, sales, customer and supplier dues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
